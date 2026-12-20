@@ -12,5 +12,6 @@ public class prob45 {
 
         }
         System.out.println(a);
+        sc.close();
     }
 }
